@@ -1,5 +1,7 @@
+
+> # 🚨 SIGNAL BADLA AAJ: 🔴 TOP warning FIRE hua!
 # 🙋 AAJ KA SIGNAL — Simple Bhasha Mein
-### Date: 2026-12-01 (shaam ke NSE data se) | Nifty: 25670.0
+### Date: 2026-12-02 (shaam ke NSE data se) | Nifty: 25670.0
 
 ---
 
@@ -27,9 +29,9 @@ Kyun? Trend upar hai LEKIN bade khiladi zor se BECH rahe hain — ye combo histo
 | Cheez | Status | Matlab |
 |---|---|---|
 | Market ka trend | **UPAR ⬆️** | Nifty apni 200-din ki average price se upar hai = healthy |
-| Bade khiladi (FII/operators) | **STRONG DOWN** | score -3.81 (+2.5 se upar = zor se kharid rahe; -2.5 se niche = zor se bech rahe) |
+| Bade khiladi (FII/operators) | **STRONG DOWN** | score -5.89 (+2.5 se upar = zor se kharid rahe; -2.5 se niche = zor se bech rahe) |
 | 🟢 Bottom signal | **off** | abhi nahi |
-| 🔴 Top warning | **off** | abhi nahi |
+| 🔴 Top warning | **🔴 ACTIVE** | Sab log overconfident = top ke paas ho sakte hain, profit bachao |
 
 **Is signal ki accuracy:** Aise dino ke baad market 10 mein se sirf 5.5 baar upar gaya — yaani coin-flip se bhi bura. Paisa lagane ka koi matlab nahi.
 
@@ -39,8 +41,8 @@ Kyun? Trend upar hai LEKIN bade khiladi zor se BECH rahe hain — ye combo histo
 
 | Kitne time baad | Kya expect karein | Imandar sach |
 |---|---|---|
-| **Kal (1 din)** | 🚫 Prediction NAHI | Humne 15 saal test kiya — agle din ka koi bhi signal **coin-flip** hai (53% up, har bucket mein same). Jo bhi "kal ye hoga" bole, usse door raho. |
-| **1-4 din** | +0.0% avg, 52% baar upar | Bucket se 1-4 din ka koi bharosemand edge NAHI (aaj ka bucket +0.0%/52% vs baseline +0.2%/56% — farak na ke barabar). Sirf ⚡/🌀 flags fire hone par halka jhukav banta hai. |
+| **Kal (1 din)** | ⚡ Halka bounce jhukav | Humne 15 saal test kiya — agle din ka koi bhi signal **coin-flip** hai (53% up, har bucket mein same). Jo bhi "kal ye hoga" bole, usse door raho. ⚡ **PAR AAJ exception fire hua:** Pro ne aaj ek hi din mein bhaari betting kaati (z=-1.28). 15 saal mein aise din ke baad agla din **12/14 saal** average se behtar raha — halka BOUNCE jhukav. (Hint hai, guarantee nahi — position sizing mat badlo.) |
+| **1-4 din** | ⚡ Halka bounce jhukav | Bucket se 1-4 din ka koi bharosemand edge NAHI (aaj ka bucket +0.0%/52% vs baseline +0.2%/56% — farak na ke barabar). Sirf ⚡/🌀 flags fire hone par halka jhukav banta hai. ⚡ **Aaj Pro-flush fire hua (z=-1.28)** — bounce jhukav 1-4 din tak bhi tested hai (4d edge +0.17/+0.33pp dono test-periods). |
 | **15 din (3 hafte)** | 🔻 Kamzori ka signal | Aaj ka bucket: -0.0%/52% vs baseline +0.7%/60%. Yahan se signal jaagna shuru hota hai (curve-test: 15d par bearish edge pakki, bullish edge 20d+ se) — par asli kaam 20-60 din mein hi hota hai. 🔻 **Dhyan do: STRONG_DOWN ka 15-din edge ASLI hai** — 15 saal mein dono test-periods kamzor (IS -0.6pp / OOS -0.9pp, 52% vs 60% baseline). Agle 2-3 hafte naya paisa lagane ki jaldi mat karo. |
 | **1 mahina (20 din)** | -0.0% avg, **51% baar upar** | baseline se KHARAB (baseline +1.0%/62%). Halka edge shuru hota hai. |
 | **2 mahine (40-60 din)** | +0.7% avg, **53% baar upar** | baseline se KHARAB (baseline +3.0%/68%). **YAHI is system ka asli edge hai** — isliye swing hold 1-2 mahine ka hai. |
@@ -54,38 +56,38 @@ Kyun? Trend upar hai LEKIN bade khiladi zor se BECH rahe hain — ye combo histo
 | Bucket | Signals | 20-din sahi | 40-din sahi | Avg 20d | Avg 40d |
 |---|---|---|---|---|---|
 | STRONG_UP | 40 | 45% | 38% | -0.0% | -0.0% |
-| MILD_UP | 33 | 58% | 42% | +0.5% | -0.0% |
+| MILD_UP | 34 | 59% | 44% | +0.6% | +0.4% |
 | NEUTRAL | 61 | 51% | 49% | -0.5% | +0.1% |
 | MILD_DOWN | 21 | 48% | 52% | -0.5% | -1.5% |
-| STRONG_DOWN | 51 | 100% | 100% | -4.5% | -5.0% |
+| STRONG_DOWN | 50 | 100% | 100% | -4.5% | -5.0% |
 
 **Aakhri 6 pakke (matured) signals:**
 
 | Signal din | Bucket | 20-din result | 40-din result |
 |---|---|---|---|
+| 2026-10-01 | MILD_UP | +4.5% ✅ | +14.5% ✅ |
 | 2026-09-30 | NEUTRAL | +1.9% ✅ | +14.8% ✅ |
 | 2026-09-29 | NEUTRAL | +1.0% ✅ | +15.1% ✅ |
 | 2026-09-28 | MILD_UP | -0.4% ❌ | +12.4% ✅ |
 | 2026-09-25 | STRONG_UP | -1.7% ❌ | +11.9% ✅ |
 | 2026-09-24 | STRONG_UP | -1.3% ❌ | +12.0% ✅ |
-| 2026-09-23 | STRONG_UP | -3.6% ❌ | +8.1% ✅ |
 
 **Abhi chal rahe (open) signals:**
 
 | Signal din | Bucket | Beete din | Ab tak |
 |---|---|---|---|
-| 2026-11-30 | STRONG_DOWN | 1 din | -0.7% ⏳ |
-| 2026-11-27 | STRONG_DOWN | 2 din | +1.5% ⏳ |
-| 2026-11-26 | STRONG_DOWN | 3 din | +0.4% ⏳ |
-| 2026-11-25 | STRONG_DOWN | 4 din | +0.6% ⏳ |
-| 2026-11-23 | STRONG_DOWN | 5 din | +2.5% ⏳ |
+| 2026-12-01 | STRONG_DOWN | 1 din | -1.2% ⏳ |
+| 2026-11-30 | STRONG_DOWN | 2 din | -1.8% ⏳ |
+| 2026-11-27 | STRONG_DOWN | 3 din | +0.2% ⏳ |
+| 2026-11-26 | STRONG_DOWN | 4 din | -0.8% ⏳ |
+| 2026-11-25 | STRONG_DOWN | 5 din | -0.6% ⏳ |
 
 > 🪞 **Ye section khud-ba-khud roz update hota hai — system apne purane signals se bhaag nahi sakta.** Accuracy girne lage to turant dikh jayega.
 
 
 ## 🏦 BANK NIFTY — WAHI SIGNAL, DUSRA INDEX (15-saal verified)
 
-**Aaj:** Bank Nifty **64,787** (+2.77% din ka)
+**Aaj:** Bank Nifty **63,786** (-0.60% din ka)
 
 | Horizon | Aaj ke bucket (STRONG DOWN) ke baad BNF | Baseline |
 |---|---|---|
@@ -100,7 +102,7 @@ Kyun? Trend upar hai LEKIN bade khiladi zor se BECH rahe hain — ye combo histo
 
 ## 🧭 SECTOR ROTATION — SABSE MAJBOOT SECTOR (15-saal tested)
 
-**⏸️ STANDBY** — OI signal abhi bullish nahi (score -3.8 < +1.0). 15-saal test ne saaf dikhaya: sector tilt **sirf bullish signal ke saath** kaam karta hai (bina signal: out-of-sample NEGATIVE tha). Isliye abhi sirf ranking dekho, lagao mat.
+**⏸️ STANDBY** — OI signal abhi bullish nahi (score -5.9 < +1.0). 15-saal test ne saaf dikhaya: sector tilt **sirf bullish signal ke saath** kaam karta hai (bina signal: out-of-sample NEGATIVE tha). Isliye abhi sirf ranking dekho, lagao mat.
 
 | Rank | Sector | 6-mahina momentum |
 |---|---|---|
@@ -169,7 +171,7 @@ In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)*
 4. Ye system 10 mein se 7-8 baar sahi hai — **2-3 baar galat bhi hoga.** Isliye upar ke niyam hi tumhara asli bachav hain.
 5. Kya kharidna hai confusion ho to: **NIFTYBEES** (Nifty 50 ETF) — isi index par ye pura system bana hai.
 
-*Ye financial advice nahi hai — 15 saal ke data par bana educational system hai. | Generated: 2026-12-02T12:27:48+00:00 UTC*
+*Ye financial advice nahi hai — 15 saal ke data par bana educational system hai. | Generated: 2026-12-02T13:16:53+00:00 UTC*
 
 ---
 
