@@ -1,5 +1,5 @@
 # 🙋 AAJ KA SIGNAL — Simple Bhasha Mein
-### Date: 2026-12-07 (shaam ke NSE data se) | Nifty: 25921.2
+### Date: 2026-12-07 (shaam ke NSE data se) | Nifty: 25989.2
 
 ---
 
@@ -85,7 +85,7 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 
 ## 🏦 BANK NIFTY — WAHI SIGNAL, DUSRA INDEX (15-saal verified)
 
-**Aaj:** Bank Nifty **64,119** (+1.33% din ka)
+**Aaj:** Bank Nifty **64,266** (+0.23% din ka)
 
 | Horizon | Aaj ke bucket (STRONG DOWN) ke baad BNF | Baseline |
 |---|---|---|
@@ -104,43 +104,43 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 
 | Rank | Sector | 6-mahina momentum |
 |---|---|---|
-| 1 | 🟢 **Realty** | +24.7% |
-| 2 | 🟢 **Bank** | +15.8% |
-| 3 | · **IT** | +14.5% |
-| 4 | · **Pharma** | +12.3% |
-| 5 | · **Auto** | +9.7% |
-| 6 | · **CapGoods** | +8.8% |
-| 7 | · **Energy** | +7.6% |
-| 8 | · **Finance** | +0.6% |
-| 9 | · **FMCG** | -0.6% |
-| 10 | · **Consumer** | -0.8% |
-| 11 | · **Telecom** | -1.5% |
-| 12 | · **Infra** | -1.5% |
-| 13 | · **Cement** | -3.2% |
-| 14 | 🔴 **Power** | -9.0% |
-| 15 | 🔴 **Metal** | -11.1% |
+| 1 | 🟢 **Realty** | +28.1% |
+| 2 | 🟢 **Bank** | +17.2% |
+| 3 | · **IT** | +15.9% |
+| 4 | · **Pharma** | +13.2% |
+| 5 | · **Auto** | +12.4% |
+| 6 | · **CapGoods** | +9.3% |
+| 7 | · **Energy** | +8.6% |
+| 8 | · **Finance** | +3.1% |
+| 9 | · **Consumer** | +0.3% |
+| 10 | · **FMCG** | -0.3% |
+| 11 | · **Infra** | -0.6% |
+| 12 | · **Telecom** | -0.7% |
+| 13 | · **Cement** | -1.7% |
+| 14 | 🔴 **Metal** | -8.8% |
+| 15 | 🔴 **Power** | -8.9% |
 
 **Kya karna:** Intezaar. Jab upar wala signal MILD_UP/STRONG_UP ho, tab ye section ACTIVE ho jayega.
 
 **Top-2 sectors ke stocks (RS order, sirf jankari ke liye):**
-- **Realty:** DLF (+41%), PRESTIGE (+30%), PHOENIXLTD (+26%), OBEROIRLTY (+19%), GODREJPROP (+9%)
-- **Bank:** PNB (+42%), KOTAKBANK (+37%), ICICIBANK (+31%), HDFCBANK (+20%), IDFCFIRSTB (+14%), FEDERALBNK (+13%)
+- **Realty:** DLF (+44%), PRESTIGE (+33%), PHOENIXLTD (+27%), OBEROIRLTY (+22%), GODREJPROP (+14%)
+- **Bank:** PNB (+46%), KOTAKBANK (+35%), ICICIBANK (+31%), HDFCBANK (+19%), IDFCFIRSTB (+17%), FEDERALBNK (+15%)
 
 > 🔴 = sabse kamzor 2 sectors — yahan naya paisa mat lagao.
 > 📏 Rule yaad rakho: KAB/KITNA upar ka MASTER SIGNAL batata hai — ye section sirf **KAHAN** (kaunsa sector) batata hai. Stop-loss -10% yahan bhi.
 
-## 💎 GEM SCANNER — aaj koi setup nahi (2026-12-07)
+## 💎 GEM SCANNER — aaj koi setup nahi (2026-12-08)
 
 **Pattern (15y decoded):** 52w-high se **40%+ gira** + **EMA50 wapas reclaim** (stabilize ho gaya) + **volume 1.5x surge** (koi bada jama kar raha). Test: aise setup ka **32.4%** chance hota hai +25% move ka (normal stock ka sirf 10.7%).
 
 Aaj koi stock teeno sharten poori nahi karta — **ye normal hai** (ye setup mahine mein ~1 baar aata hai;
 isi selectivity se edge hai).
 
-**📒 Pichle gems ka hisaab:** 2026-10-08 TRENT: 🔄 OPEN +15% (39d) · 2026-10-09 TRENT: 🔄 OPEN +15% (38d) · 2026-10-14 TATAELXSI: 🔄 OPEN +19% (35d)
+**📒 Pichle gems ka hisaab:** 2026-10-08 TRENT: 🔄 OPEN +15% (40d) · 2026-10-09 TRENT: 🔄 OPEN +15% (39d) · 2026-10-14 TATAELXSI: 🔄 OPEN +14% (36d)
 
 > 🔎 *Imandari note: backtest aaj ke zinda stocks par hai (survivorship) — isliye real expectancy thodi kam maan ke chalo; position sizing (5-10% max) hi asli suraksha hai. Midcaps par ye pattern TEST KIYA aur FAIL hua (+1.2% vs +6.7-11.5%) — gems sirf LARGE-CAP mein khoje jayenge, kyunki quality ka floor wahi hota hai.*
 
-## 🏆 STOCK SWEEP — NIFTY 50 KE SABSE STRONG STOCKS (2026-12-07)
+## 🏆 STOCK SWEEP — NIFTY 50 KE SABSE STRONG STOCKS (2026-12-08)
 
 **Rule (15-saal tested):** A+ = price EMA50 ke upar **+** RS top-10% (126-din return, 50 stocks mein).
 In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)** se beat kiya
@@ -148,14 +148,14 @@ In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)*
 
 | Stock | Grade | RS rank /100 | 1-mahina return | Price |
 |---|---|---|---|---|
-| **DIVISLAB** | A+ ⭐ | 100 | +28.3% | 12,875 |
-| **KOTAKBANK** | A+ ⭐ | 97 | +13.7% | 522 |
-| **HCLTECH** | A+ ⭐ | 95 | +7.6% | 1,512 |
-| **ICICIBANK** | A+ ⭐ | 93 | +16.0% | 1,652 |
-| **TCS** | A+ ⭐ | 91 | +9.4% | 2,665 |
-| BAJFINANCE | B (watch) | 89 | +9.4% | 1,088 |
-| TRENT | B (watch) | 87 | +8.5% | 3,321 |
-| HDFCBANK | B (watch) | 85 | +18.0% | 869 |
+| **DIVISLAB** | A+ ⭐ | 100 | +27.7% | 12,949 |
+| **KOTAKBANK** | A+ ⭐ | 97 | +12.3% | 524 |
+| **HCLTECH** | A+ ⭐ | 95 | +5.9% | 1,515 |
+| **ICICIBANK** | A+ ⭐ | 93 | +11.6% | 1,675 |
+| **BAJFINANCE** | A+ ⭐ | 91 | +2.5% | 1,097 |
+| TCS | B (watch) | 89 | +6.0% | 2,645 |
+| TRENT | B (watch) | 87 | +8.4% | 3,313 |
+| HDFCBANK | B (watch) | 85 | +14.8% | 872 |
 
 > 💡 **Kaise use karein:** ye "kya kharidna" ka shortlist hai — lekin **kab/kitna** upar wala MASTER
 > SIGNAL hi batayega. Entry signal weak ho to shortlist sirf watchlist hai. Stop-loss -10% yahan bhi pakka.
@@ -169,7 +169,7 @@ In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)*
 4. Ye system 10 mein se 7-8 baar sahi hai — **2-3 baar galat bhi hoga.** Isliye upar ke niyam hi tumhara asli bachav hain.
 5. Kya kharidna hai confusion ho to: **NIFTYBEES** (Nifty 50 ETF) — isi index par ye pura system bana hai.
 
-*Ye financial advice nahi hai — 15 saal ke data par bana educational system hai. | Generated: 2026-12-08T03:32:00+00:00 UTC*
+*Ye financial advice nahi hai — 15 saal ke data par bana educational system hai. | Generated: 2026-12-08T04:39:19+00:00 UTC*
 
 ---
 

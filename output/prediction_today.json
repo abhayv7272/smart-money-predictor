@@ -6,9 +6,9 @@
   "bottom_signal_B3": "off",
   "top_warning_T4": "\ud83d\udd34 ACTIVE",
   "data_date": "2026-12-07",
-  "price_date": "2026-12-07",
-  "nifty_close": 25921.2,
-  "dma200": 24004.57,
+  "price_date": "2026-12-08",
+  "nifty_close": 25989.2,
+  "dma200": 24005.48,
   "score_v2": -2.67,
   "bucket": "STRONG_DOWN",
   "components": {
@@ -22,8 +22,6 @@
   "layer2_new_entry": "NO new entries",
   "layer3_outlook_40d": "+0.1% avg, 54% up",
   "layer3_outlook_60d": "+0.6% avg, 53% up",
-  "generated_utc": "2026-12-08T03:32:00+00:00",
-  "new_oi_dates_added": [
-    "2026-12-07"
-  ]
+  "generated_utc": "2026-12-08T04:39:19+00:00",
+  "new_oi_dates_added": []
 }
