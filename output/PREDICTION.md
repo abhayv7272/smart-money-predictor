@@ -1,5 +1,5 @@
 # 🙋 AAJ KA SIGNAL — Simple Bhasha Mein
-### Date: 2026-12-04 (shaam ke NSE data se) | Nifty: 25698.9
+### Date: 2026-12-07 (shaam ke NSE data se) | Nifty: 25921.2
 
 ---
 
@@ -27,7 +27,7 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 | Cheez | Status | Matlab |
 |---|---|---|
 | Market ka trend | **UPAR ⬆️** | Nifty apni 200-din ki average price se upar hai = healthy |
-| Bade khiladi (FII/operators) | **STRONG DOWN** | score -3.47 (+2.5 se upar = zor se kharid rahe; -2.5 se niche = zor se bech rahe) |
+| Bade khiladi (FII/operators) | **STRONG DOWN** | score -2.67 (+2.5 se upar = zor se kharid rahe; -2.5 se niche = zor se bech rahe) |
 | 🟢 Bottom signal | **off** | abhi nahi |
 | 🔴 Top warning | **🔴 ACTIVE** | Sab log overconfident = top ke paas ho sakte hain, profit bachao |
 
@@ -47,14 +47,14 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 
 > 💡 **Matlab:** aaj entry lo to result ka asli test **1-2 mahine baad** hona hai. Beech ke din-hafte ka shor ignore karo — stop-loss (-10%) ke alawa koi reaction mat do.
 
-## 📒 SYSTEM KA APNA REPORT CARD (pichhle 12 mahine ke 206 daily signals — khud ka hisaab)
+## 📒 SYSTEM KA APNA REPORT CARD (pichhle 12 mahine ke 205 daily signals — khud ka hisaab)
 
-**20-din accuracy: 63%  |  40-din accuracy: 60%** (✅ = jo promise kiya wahi hua: bullish/neutral bucket → market upar; STRONG_DOWN → market baseline se kamzor)
+**20-din accuracy: 62%  |  40-din accuracy: 60%** (✅ = jo promise kiya wahi hua: bullish/neutral bucket → market upar; STRONG_DOWN → market baseline se kamzor)
 
 | Bucket | Signals | 20-din sahi | 40-din sahi | Avg 20d | Avg 40d |
 |---|---|---|---|---|---|
 | STRONG_UP | 41 | 46% | 39% | +0.1% | +0.3% |
-| MILD_UP | 35 | 60% | 46% | +0.7% | +0.8% |
+| MILD_UP | 34 | 59% | 50% | +1.0% | +1.3% |
 | NEUTRAL | 60 | 50% | 50% | -0.5% | +0.1% |
 | MILD_DOWN | 20 | 45% | 55% | -0.6% | -1.5% |
 | STRONG_DOWN | 50 | 100% | 100% | -4.5% | -5.0% |
@@ -63,22 +63,22 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 
 | Signal din | Bucket | 20-din result | 40-din result |
 |---|---|---|---|
+| 2026-10-07 | MILD_UP | +8.6% ✅ | +14.7% ✅ |
 | 2026-10-06 | MILD_UP | +5.2% ✅ | +12.8% ✅ |
 | 2026-10-05 | STRONG_UP | +5.6% ✅ | +13.7% ✅ |
 | 2026-10-01 | MILD_UP | +4.5% ✅ | +14.5% ✅ |
 | 2026-09-30 | NEUTRAL | +1.9% ✅ | +14.8% ✅ |
 | 2026-09-29 | NEUTRAL | +1.0% ✅ | +15.1% ✅ |
-| 2026-09-28 | MILD_UP | -0.4% ❌ | +12.4% ✅ |
 
 **Abhi chal rahe (open) signals:**
 
 | Signal din | Bucket | Beete din | Ab tak |
 |---|---|---|---|
-| 2026-12-03 | STRONG_DOWN | 1 din | +0.2% ⏳ |
-| 2026-12-02 | STRONG_DOWN | 2 din | +0.1% ⏳ |
-| 2026-12-01 | STRONG_DOWN | 3 din | -1.1% ⏳ |
-| 2026-11-30 | STRONG_DOWN | 4 din | -1.7% ⏳ |
-| 2026-11-27 | STRONG_DOWN | 5 din | +0.4% ⏳ |
+| 2026-12-04 | STRONG_DOWN | 1 din | +0.9% ⏳ |
+| 2026-12-03 | STRONG_DOWN | 2 din | +1.1% ⏳ |
+| 2026-12-02 | STRONG_DOWN | 3 din | +1.0% ⏳ |
+| 2026-12-01 | STRONG_DOWN | 4 din | -0.2% ⏳ |
+| 2026-11-30 | STRONG_DOWN | 5 din | -0.9% ⏳ |
 
 > 🪞 **Ye section khud-ba-khud roz update hota hai — system apne purane signals se bhaag nahi sakta.** Accuracy girne lage to turant dikh jayega.
 
@@ -100,47 +100,47 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 
 ## 🧭 SECTOR ROTATION — SABSE MAJBOOT SECTOR (15-saal tested)
 
-**⏸️ STANDBY** — OI signal abhi bullish nahi (score -3.5 < +1.0). 15-saal test ne saaf dikhaya: sector tilt **sirf bullish signal ke saath** kaam karta hai (bina signal: out-of-sample NEGATIVE tha). Isliye abhi sirf ranking dekho, lagao mat.
+**⏸️ STANDBY** — OI signal abhi bullish nahi (score -2.7 < +1.0). 15-saal test ne saaf dikhaya: sector tilt **sirf bullish signal ke saath** kaam karta hai (bina signal: out-of-sample NEGATIVE tha). Isliye abhi sirf ranking dekho, lagao mat.
 
 | Rank | Sector | 6-mahina momentum |
 |---|---|---|
-| 1 | 🟢 **Realty** | +24.6% |
-| 2 | 🟢 **Bank** | +15.7% |
-| 3 | · **Pharma** | +13.1% |
-| 4 | · **Auto** | +9.4% |
-| 5 | · **CapGoods** | +8.0% |
-| 6 | · **IT** | +7.7% |
-| 7 | · **Energy** | +4.5% |
-| 8 | · **Consumer** | +1.0% |
-| 9 | · **Finance** | +0.3% |
-| 10 | · **FMCG** | -1.0% |
-| 11 | · **Infra** | -2.1% |
-| 12 | · **Cement** | -2.5% |
-| 13 | · **Telecom** | -4.5% |
-| 14 | 🔴 **Power** | -10.5% |
-| 15 | 🔴 **Metal** | -13.5% |
+| 1 | 🟢 **Realty** | +24.7% |
+| 2 | 🟢 **Bank** | +15.8% |
+| 3 | · **IT** | +14.5% |
+| 4 | · **Pharma** | +12.3% |
+| 5 | · **Auto** | +9.7% |
+| 6 | · **CapGoods** | +8.8% |
+| 7 | · **Energy** | +7.6% |
+| 8 | · **Finance** | +0.6% |
+| 9 | · **FMCG** | -0.6% |
+| 10 | · **Consumer** | -0.8% |
+| 11 | · **Telecom** | -1.5% |
+| 12 | · **Infra** | -1.5% |
+| 13 | · **Cement** | -3.2% |
+| 14 | 🔴 **Power** | -9.0% |
+| 15 | 🔴 **Metal** | -11.1% |
 
 **Kya karna:** Intezaar. Jab upar wala signal MILD_UP/STRONG_UP ho, tab ye section ACTIVE ho jayega.
 
 **Top-2 sectors ke stocks (RS order, sirf jankari ke liye):**
-- **Realty:** DLF (+40%), PRESTIGE (+29%), PHOENIXLTD (+28%), OBEROIRLTY (+17%), GODREJPROP (+9%)
-- **Bank:** PNB (+40%), KOTAKBANK (+37%), ICICIBANK (+31%), IDFCFIRSTB (+18%), HDFCBANK (+17%), FEDERALBNK (+15%)
+- **Realty:** DLF (+41%), PRESTIGE (+30%), PHOENIXLTD (+26%), OBEROIRLTY (+19%), GODREJPROP (+9%)
+- **Bank:** PNB (+42%), KOTAKBANK (+37%), ICICIBANK (+31%), HDFCBANK (+20%), IDFCFIRSTB (+14%), FEDERALBNK (+13%)
 
 > 🔴 = sabse kamzor 2 sectors — yahan naya paisa mat lagao.
 > 📏 Rule yaad rakho: KAB/KITNA upar ka MASTER SIGNAL batata hai — ye section sirf **KAHAN** (kaunsa sector) batata hai. Stop-loss -10% yahan bhi.
 
-## 💎 GEM SCANNER — aaj koi setup nahi (2026-12-04)
+## 💎 GEM SCANNER — aaj koi setup nahi (2026-12-07)
 
 **Pattern (15y decoded):** 52w-high se **40%+ gira** + **EMA50 wapas reclaim** (stabilize ho gaya) + **volume 1.5x surge** (koi bada jama kar raha). Test: aise setup ka **32.4%** chance hota hai +25% move ka (normal stock ka sirf 10.7%).
 
 Aaj koi stock teeno sharten poori nahi karta — **ye normal hai** (ye setup mahine mein ~1 baar aata hai;
 isi selectivity se edge hai).
 
-**📒 Pichle gems ka hisaab:** 2026-10-08 TRENT: 🔄 OPEN +19% (38d) · 2026-10-09 TRENT: 🔄 OPEN +20% (37d) · 2026-10-14 TATAELXSI: 🔄 OPEN +9% (34d)
+**📒 Pichle gems ka hisaab:** 2026-10-08 TRENT: 🔄 OPEN +15% (39d) · 2026-10-09 TRENT: 🔄 OPEN +15% (38d) · 2026-10-14 TATAELXSI: 🔄 OPEN +19% (35d)
 
 > 🔎 *Imandari note: backtest aaj ke zinda stocks par hai (survivorship) — isliye real expectancy thodi kam maan ke chalo; position sizing (5-10% max) hi asli suraksha hai. Midcaps par ye pattern TEST KIYA aur FAIL hua (+1.2% vs +6.7-11.5%) — gems sirf LARGE-CAP mein khoje jayenge, kyunki quality ka floor wahi hota hai.*
 
-## 🏆 STOCK SWEEP — NIFTY 50 KE SABSE STRONG STOCKS (2026-12-03)
+## 🏆 STOCK SWEEP — NIFTY 50 KE SABSE STRONG STOCKS (2026-12-07)
 
 **Rule (15-saal tested):** A+ = price EMA50 ke upar **+** RS top-10% (126-din return, 50 stocks mein).
 In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)** se beat kiya
@@ -148,14 +148,14 @@ In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)*
 
 | Stock | Grade | RS rank /100 | 1-mahina return | Price |
 |---|---|---|---|---|
-| **DIVISLAB** | A+ ⭐ | 100 | +27.5% | 12,681 |
-| **KOTAKBANK** | A+ ⭐ | 97 | +12.9% | 517 |
-| **ICICIBANK** | A+ ⭐ | 95 | +18.4% | 1,643 |
-| **TRENT** | A+ ⭐ | 93 | +13.1% | 3,445 |
-| **BAJFINANCE** | A+ ⭐ | 91 | +13.7% | 1,091 |
-| HCLTECH | B (watch) | 89 | -3.9% | 1,378 |
-| HDFCBANK | B (watch) | 87 | +23.1% | 862 |
-| EICHERMOT | B (watch) | 85 | +13.3% | 8,172 |
+| **DIVISLAB** | A+ ⭐ | 100 | +28.3% | 12,875 |
+| **KOTAKBANK** | A+ ⭐ | 97 | +13.7% | 522 |
+| **HCLTECH** | A+ ⭐ | 95 | +7.6% | 1,512 |
+| **ICICIBANK** | A+ ⭐ | 93 | +16.0% | 1,652 |
+| **TCS** | A+ ⭐ | 91 | +9.4% | 2,665 |
+| BAJFINANCE | B (watch) | 89 | +9.4% | 1,088 |
+| TRENT | B (watch) | 87 | +8.5% | 3,321 |
+| HDFCBANK | B (watch) | 85 | +18.0% | 869 |
 
 > 💡 **Kaise use karein:** ye "kya kharidna" ka shortlist hai — lekin **kab/kitna** upar wala MASTER
 > SIGNAL hi batayega. Entry signal weak ho to shortlist sirf watchlist hai. Stop-loss -10% yahan bhi pakka.
@@ -169,61 +169,58 @@ In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)*
 4. Ye system 10 mein se 7-8 baar sahi hai — **2-3 baar galat bhi hoga.** Isliye upar ke niyam hi tumhara asli bachav hain.
 5. Kya kharidna hai confusion ho to: **NIFTYBEES** (Nifty 50 ETF) — isi index par ye pura system bana hai.
 
-*Ye financial advice nahi hai — 15 saal ke data par bana educational system hai. | Generated: 2026-12-04T22:45:12+00:00 UTC*
+*Ye financial advice nahi hai — 15 saal ke data par bana educational system hai. | Generated: 2026-12-08T03:32:00+00:00 UTC*
 
 ---
 
 ## 🧲 INDEX SWEEP SCANNER — konsa index STRONG hai?
 
-*Session: 2026-12-04 · scan: saare NSE indices (bond/G-sec chhodke)*
+*Session: 2026-12-07 · scan: saare NSE indices (bond/G-sec chhodke)*
 
 **Ye kya hai (1 line):** Jab koi index apne purane LOW ke niche wick maar ke wapas UPAR band ho (= stop-loss hunt complete), to wo index aur uske stocks aage strong rehne ke candidate hain.
 
-### ✅ Aaj 11 index mein SWEEP COMPLETE hua:
+### ✅ Aaj 8 index mein SWEEP COMPLETE hua:
 
 | # | GRADE | Index | 20d RS rank | Swept Level | Depth% | Wick% | Close vs Level | RSI | Trend(>E50) | Score |
 |---|-------|-------|-------------|-------------|--------|-------|----------------|-----|-------------|-------|
-| 1 | 🟢 A+ | **Nifty Bank** | 99/100 | 62957.70 | 0.54 | 38 | +1.84% | 65 | ✅ | 64 |
-| 2 | 🟢 A+ | **Nifty50 PR 2x Leverage** | 97/100 | 13154.90 | 1.02 | 64 | +0.87% | 61 | ✅ | 67 |
-| 3 | 🟢 A+ | **Nifty Financial Services** | 96/100 | 28317.55 | 0.23 | 51 | +1.47% | 65 | ✅ | 64 |
-| 4 | 🟢 A+ | **Nifty Financial Services 25/50** | 95/100 | 30249.80 | 0.55 | 57 | +0.94% | 62 | ✅ | 65 |
-| 5 | 🟢 A+ | **Nifty MidSmall Financial Services** | 92/100 | 22207.70 | 0.38 | 57 | +1.56% | 59 | ✅ | 76 |
-| 6 | 🟢 A+ | **Nifty India Internet** | 88/100 | 1450.65 | 0.62 | 85 | +0.72% | 62 | ✅ | 77 |
-| 7 | 🟢 A+ | **Nifty 50** | 86/100 | 25565.90 | 0.43 | 64 | +0.52% | 62 | ✅ | 67 |
-| 8 | 🟢 A+ | **Nifty100 ESG Sector Leaders** | 78/100 | 4219.10 | 0.58 | 69 | +0.29% | 60 | ✅ | 68 |
-| 9 | 🟢 A+ | **Nifty REITs & Realty** | 63/100 | 1929.30 | 0.74 | 79 | +0.86% | 60 | ✅ | 78 |
-| 10 | 🟡 B | **NIFTY500 Value 50** | 22/100 | 15410.20 | 0.72 | 76 | +0.26% | 50 | ✅ | 71 |
-| 11 | 🟡 B | **Nifty Oil & Gas** | 22/100 | 11255.20 | 0.44 | 61 | +0.53% | 55 | ✅ | 76 |
+| 1 | 🟡 B | **Nifty Rural** | 38/100 | 15280.35 | 0.14 | 41 | +0.78% | 55 | ✅ | 71 |
+| 2 | 🟡 B | **Nifty200 Alpha 30** | 34/100 | 26539.65 | 0.18 | 51 | +0.72% | 58 | ✅ | 74 |
+| 3 | 🟡 B | **Nifty Transportation & Logistics** | 33/100 | 26217.60 | 0.27 | 32 | +0.54% | 57 | ✅ | 66 |
+| 4 | 🟡 B | **Nifty Housing** | 33/100 | 12010.80 | 0.16 | 38 | +0.75% | 57 | ✅ | 68 |
+| 5 | 🟡 B | **Nifty Oil & Gas** | 25/100 | 11255.20 | 0.21 | 65 | +0.96% | 57 | ✅ | 78 |
+| 6 | 🟡 B | **Nifty500 Multicap Infrastructure 50:30:20** | 24/100 | 14482.65 | 0.16 | 60 | +0.68% | 56 | ✅ | 76 |
+| 7 | 🟡 B | **Nifty India Infrastructure & Logistics** | 20/100 | 11749.50 | 0.29 | 98 | +0.41% | 54 | ✅ | 82 |
+| 8 | 🟡 B | **Nifty Core Housing** | 19/100 | 15167.45 | 0.28 | 85 | +0.59% | 51 | ✅ | 76 |
 
 **GRADE ka matlab (1 saal, 131 indices, 1,486 sweeps par test kiya):**
 - 🟢 **A+** = sweep + index pehle se STRONG (RS≥50) + trend upar → aage 10-20 din baaki market se behtar chalne ke best chances (+0.9% extra, 54-55% beat)
 - 🟡 **B** = sweep + (strong RS *ya* uptrend, dono nahi) → theek-thaak, half conviction
 - ⚪ **C** = weak index ka counter-trend sweep → KOI edge nahi mila, sirf jaankari
 
-**Aaj ka #1: Nifty Bank** (🟢 A+) — level 62957.70 sweep karke +1.84% upar band hua.
+**Aaj ka #1: Nifty Rural** (🟡 B) — level 15280.35 sweep karke +0.78% upar band hua.
 
 **Kaise use karna (swing ke liye):**
 - Ye WATCHLIST hai, buy-order nahi — A+ wale index (aur uske bade stocks) nazar mein rakho
-- Agle din index **62957.70 ke UPAR TIKA RAHE** to setup valid
-- Setup FAIL = close wapas sweep low (62616.00) ke niche → bhool jao
+- Agle din index **15280.35 ke UPAR TIKA RAHE** to setup valid
+- Setup FAIL = close wapas sweep low (15258.50) ke niche → bhool jao
 - Paisa lagana hamesha MASTER SIGNAL (upar wala) ke hisab se — ye scanner sirf batata hai KONSA index/sector strong hai
 
-![Nifty Bank](charts/sweep_nifty_bank.png)
+![Nifty Rural](charts/sweep_nifty_rural.png)
 
-![Nifty50 PR 2x Leverage](charts/sweep_nifty50_pr_2x_leverage.png)
+![Nifty200 Alpha 30](charts/sweep_nifty200_alpha_30.png)
 
-![Nifty Financial Services](charts/sweep_nifty_financial_services.png)
+![Nifty Transportation & Logistics](charts/sweep_nifty_transportation_logistics.png)
 
-![Nifty Financial Services 25/50](charts/sweep_nifty_financial_services_25_50.png)
+![Nifty Housing](charts/sweep_nifty_housing.png)
 
-![Nifty MidSmall Financial Services](charts/sweep_nifty_midsmall_financial_services.png)
+![Nifty Oil & Gas](charts/sweep_nifty_oil_gas.png)
 
 
 ---
 
 ## 📅 WEEKLY SWEEP SCANNER — bada timeframe, zyada strong signal
 
-*Last closed week ke hisab se · data till 2026-12-04 · ye signal pura hafta valid rehta hai*
+*Last closed week ke hisab se · data till 2026-12-07 · ye signal pura hafta valid rehta hai*
 
 **Ye kya hai (1 line):** Jo kaam daily sweep 1 din mein karta hai, wahi WEEKLY candle par ho to bade khiladi ka POORE HAFTE ka sauda dikhta hai — isliye ye signal zyada bharosemand hai (15-saal test: Nifty +8 hafte 69% win, Bank Nifty 76% win).
 
@@ -258,54 +255,54 @@ In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)*
 
 *Yahan har sweep 1-2 hafte tak dikhta rahega taaki khud dekh sako: sweep ke baad sach mein uptrend aaya ya nahi.*
 
-### 🧲 DAILY sweeps (pichle 10 din ke 19 setups):
+### 🧲 DAILY sweeps (pichle 10 din ke 29 setups):
 
 | Index | Sweep kab | Kitne din hue | Tab close | Ab close | Badlav | Status |
 |-------|-----------|---------------|-----------|----------|--------|--------|
-| **Nifty India Internet** | 2026-12-03 | 1 din | 1464.75 | 1461.10 | **-0.2%** | 🟡 WATCH (level ke upar tika hai) |
-| **Nifty Chemicals** | 2026-12-03 | 1 din | 29332.30 | 29162.50 | **-0.6%** | 🟡 WATCH (level ke upar tika hai) |
-| **Nifty Next 50** | 2026-12-01 | 3 din | 73801.10 | 73433.60 | **-0.5%** | ❌ FAIL (sweep low tod diya) |
-| **NIFTY Alpha Quality Low-Volatility 30** | 2026-12-01 | 3 din | 23290.65 | 23119.75 | **-0.7%** | ❌ FAIL (sweep low tod diya) |
-| **NIFTY200 Quality 30** | 2026-12-01 | 3 din | 20354.45 | 20100.55 | **-1.2%** | ❌ FAIL (sweep low tod diya) |
-| **Nifty Midcap Select** | 2026-12-01 | 3 din | 14604.70 | 14375.90 | **-1.6%** | ❌ FAIL (sweep low tod diya) |
-| **Nifty MidSmall IT & Telecom** | 2026-11-30 | 4 din | 10219.20 | 10096.35 | **-1.2%** | 🟡 WATCH (level ke upar tika hai) |
-| **Nifty500 Multicap Infrastructure 50:30:20** | 2026-11-26 | 6 din | 14622.25 | 14541.85 | **-0.5%** | 🟠 KAMZOR (level ke niche, par sweep low nahi toda) |
-| **Nifty India Defence** | 2026-11-20 | 9 din | 8958.70 | 9675.45 | **+8.0%** | ✅ UPTREND chal raha |
-| **Nifty Alpha 50** | 2026-11-20 | 9 din | 53530.15 | 55462.05 | **+3.6%** | ✅ UPTREND chal raha |
-| **Nifty500 Multicap Momentum Quality 50** | 2026-11-20 | 9 din | 40316.85 | 41422.60 | **+2.7%** | ✅ UPTREND chal raha |
-| **Nifty200 Momentum 30** | 2026-11-20 | 9 din | 30006.40 | 30436.20 | **+1.4%** | ✅ UPTREND chal raha |
-| *...aur 7 setups* | | | | | | *(unme ✅ 5 / ❌ 1)* |
+| **Nifty50 PR 2x Leverage** | 2026-12-04 | 1 din | 13269.85 | 13493.25 | **+1.7%** | ✅ UPTREND chal raha |
+| **Nifty50 TR 2x Leverage** | 2026-12-04 | 1 din | 20264.60 | 20605.75 | **+1.7%** | ✅ UPTREND chal raha |
+| **Nifty Top 20 Equal Weight** | 2026-12-04 | 1 din | 9542.00 | 9671.25 | **+1.4%** | ✅ UPTREND chal raha |
+| **NIFTY500 Value 50** | 2026-12-04 | 1 din | 15450.30 | 15651.00 | **+1.3%** | ✅ UPTREND chal raha |
+| **Nifty 50** | 2026-12-04 | 1 din | 25698.90 | 25921.20 | **+0.9%** | ✅ UPTREND chal raha |
+| **Nifty100 ESG Sector Leaders** | 2026-12-04 | 1 din | 4231.30 | 4264.45 | **+0.8%** | ✅ UPTREND chal raha |
+| **Nifty 100** | 2026-12-04 | 1 din | 26590.95 | 26798.45 | **+0.8%** | ✅ UPTREND chal raha |
+| **Nifty Midcap150 Momentum 50** | 2026-12-04 | 1 din | 63956.35 | 64311.25 | **+0.6%** | ✅ UPTREND chal raha |
+| **Nifty Oil & Gas** | 2026-12-04 | 1 din | 11315.05 | 11363.50 | **+0.4%** | ✅ UPTREND chal raha |
+| **Nifty India Internet** | 2026-12-04 | 1 din | 1461.10 | 1466.30 | **+0.4%** | ✅ UPTREND chal raha |
+| **Nifty Financial Services** | 2026-12-04 | 1 din | 28733.40 | 28805.40 | **+0.3%** | ✅ UPTREND chal raha |
+| **Nifty Bank** | 2026-12-04 | 1 din | 64118.75 | 64265.60 | **+0.2%** | ✅ UPTREND chal raha |
+| *...aur 17 setups* | | | | | | *(unme ✅ 11 / ❌ 2)* |
 
 ### 📅 WEEKLY sweeps (pichle 3 closed weeks ke 12 setups):
 
 | Index | Sweep week | Kitne hafte hue | Pools | Tab close | Ab close | Badlav | Status |
 |-------|------------|-----------------|-------|-----------|----------|--------|--------|
-| **Nifty50 PR 1x Inverse** | 2026-12-04 | 0 hafte | 1 | 208.70 | 208.70 | **+0.0%** | 🟡 WATCH (level ke upar tika hai) |
-| **Nifty50 TR 1x Inverse** | 2026-12-04 | 0 hafte | 1 | 169.15 | 169.15 | **+0.0%** | 🟡 WATCH (level ke upar tika hai) |
-| **Nifty Alpha 50** | 2026-11-27 | 1 hafte | 2 ⚠️ | 53775.60 | 55462.05 | **+3.1%** | ✅ UPTREND chal raha |
-| **Nifty500 Multicap Momentum Quality 50** | 2026-11-27 | 1 hafte | 2 ⚠️ | 40827.95 | 41422.60 | **+1.5%** | ✅ UPTREND chal raha |
-| **Nifty200 Momentum 30** | 2026-11-27 | 1 hafte | 1 | 30161.25 | 30436.20 | **+0.9%** | ✅ UPTREND chal raha |
-| **Nifty Midcap Select** | 2026-11-27 | 1 hafte | 2 ⚠️ | 14360.25 | 14375.90 | **+0.1%** | ✅ UPTREND chal raha |
-| **NIFTY200 Quality 30** | 2026-11-20 | 2 hafte | 2 ⚠️ | 19768.30 | 20100.55 | **+1.7%** | ✅ UPTREND chal raha |
-| **Nifty500 Equal Weight** | 2026-11-20 | 2 hafte | 1 | 14561.60 | 14600.00 | **+0.3%** | ✅ UPTREND chal raha |
-| **NIFTY Midcap 100** | 2026-11-20 | 2 hafte | 1 | 62031.00 | 62037.35 | **+0.0%** | ✅ UPTREND chal raha |
-| **Nifty Midcap 150** | 2026-11-20 | 2 hafte | 1 | 22750.80 | 22706.25 | **-0.2%** | 🟡 WATCH (level ke upar tika hai) |
-| **NIFTY Midcap150 Quality 50** | 2026-11-20 | 2 hafte | 1 | 23455.70 | 23380.70 | **-0.3%** | 🟡 WATCH (level ke upar tika hai) |
-| **NIFTY100 Alpha 30** | 2026-11-20 | 2 hafte | 1 | 17916.25 | 17798.05 | **-0.7%** | 🟡 WATCH (level ke upar tika hai) |
+| **Nifty50 PR 1x Inverse** | 2026-12-04 | 0 hafte | 1 | 208.70 | 207.00 | **-0.8%** | 🟡 WATCH (level ke upar tika hai) |
+| **Nifty50 TR 1x Inverse** | 2026-12-04 | 0 hafte | 1 | 169.15 | 167.75 | **-0.8%** | 🟡 WATCH (level ke upar tika hai) |
+| **Nifty Alpha 50** | 2026-11-27 | 1 hafte | 2 ⚠️ | 53775.60 | 55810.60 | **+3.8%** | ✅ UPTREND chal raha |
+| **Nifty500 Multicap Momentum Quality 50** | 2026-11-27 | 1 hafte | 2 ⚠️ | 40827.95 | 41491.85 | **+1.6%** | ✅ UPTREND chal raha |
+| **Nifty200 Momentum 30** | 2026-11-27 | 1 hafte | 1 | 30161.25 | 30616.05 | **+1.5%** | ✅ UPTREND chal raha |
+| **Nifty Midcap Select** | 2026-11-27 | 1 hafte | 2 ⚠️ | 14360.25 | 14476.90 | **+0.8%** | ✅ UPTREND chal raha |
+| **NIFTY200 Quality 30** | 2026-11-20 | 2 hafte | 2 ⚠️ | 19768.30 | 20453.75 | **+3.5%** | ✅ UPTREND chal raha |
+| **Nifty500 Equal Weight** | 2026-11-20 | 2 hafte | 1 | 14561.60 | 14672.25 | **+0.8%** | ✅ UPTREND chal raha |
+| **NIFTY Midcap 100** | 2026-11-20 | 2 hafte | 1 | 62031.00 | 62394.95 | **+0.6%** | ✅ UPTREND chal raha |
+| **NIFTY Midcap150 Quality 50** | 2026-11-20 | 2 hafte | 1 | 23455.70 | 23580.65 | **+0.5%** | ✅ UPTREND chal raha |
+| **Nifty Midcap 150** | 2026-11-20 | 2 hafte | 1 | 22750.80 | 22811.05 | **+0.3%** | ✅ UPTREND chal raha |
+| **NIFTY100 Alpha 30** | 2026-11-20 | 2 hafte | 1 | 17916.25 | 17877.35 | **-0.2%** | 🟡 WATCH (level ke upar tika hai) |
 
-**Scorecard (weekly):** ✅ 7 working | ❌ 0 failed | baki watch/kamzor — market ke saath milake dekho (agar pura market gira hai to sweep-fail market ki galti hai, system ki nahi).
+**Scorecard (weekly):** ✅ 9 working | ❌ 0 failed | baki watch/kamzor — market ke saath milake dekho (agar pura market gira hai to sweep-fail market ki galti hai, system ki nahi).
 
 ⚠️ = Pools≥2 (ek saath kai lows toda) — test mein ye setups KAMZOR nikle (43% beat vs 59%), inse bachke raho.
 
 **Status samajhna:** ✅ = sweep sahi nikla, uptrend chal raha | 🟡 = level ke upar hai, thoda aur time do | 🟠 = kamzor pada | ❌ = sweep low toot gaya = setup FAIL, bhool jao
 
-![Nifty India Internet](charts/track_nifty_india_internet.png)
+![Nifty50 PR 2x Leverage](charts/track_nifty50_pr_2x_leverage.png)
 
-![Nifty Chemicals](charts/track_nifty_chemicals.png)
+![Nifty50 TR 2x Leverage](charts/track_nifty50_tr_2x_leverage.png)
 
-![Nifty Next 50](charts/track_nifty_next_50.png)
+![Nifty Top 20 Equal Weight](charts/track_nifty_top_20_equal_weight.png)
 
-![NIFTY Alpha Quality Low-Volatility 30](charts/track_nifty_alpha_quality_low_volatility_30.png)
+![NIFTY500 Value 50](charts/track_nifty500_value_50.png)
 
 ![Nifty50 PR 1x Inverse](charts/wtrack_nifty50_pr_1x_inverse.png)
 
