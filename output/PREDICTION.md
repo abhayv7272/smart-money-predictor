@@ -1,5 +1,5 @@
 # 🙋 AAJ KA SIGNAL — Simple Bhasha Mein
-### Date: 2026-12-11 (shaam ke NSE data se) | Nifty: 25921.8
+### Date: 2026-12-14 (shaam ke NSE data se) | Nifty: 25900.6
 
 ---
 
@@ -27,7 +27,7 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 | Cheez | Status | Matlab |
 |---|---|---|
 | Market ka trend | **UPAR ⬆️** | Nifty apni 200-din ki average price se upar hai = healthy |
-| Bade khiladi (FII/operators) | **STRONG DOWN** | score -3.68 (+2.5 se upar = zor se kharid rahe; -2.5 se niche = zor se bech rahe) |
+| Bade khiladi (FII/operators) | **STRONG DOWN** | score -4.96 (+2.5 se upar = zor se kharid rahe; -2.5 se niche = zor se bech rahe) |
 | 🟢 Bottom signal | **off** | abhi nahi |
 | 🔴 Top warning | **🔴 ACTIVE** | Sab log overconfident = top ke paas ho sakte hain, profit bachao |
 
@@ -47,13 +47,13 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 
 > 💡 **Matlab:** aaj entry lo to result ka asli test **1-2 mahine baad** hona hai. Beech ke din-hafte ka shor ignore karo — stop-loss (-10%) ke alawa koi reaction mat do.
 
-## 📒 SYSTEM KA APNA REPORT CARD (pichhle 12 mahine ke 206 daily signals — khud ka hisaab)
+## 📒 SYSTEM KA APNA REPORT CARD (pichhle 12 mahine ke 205 daily signals — khud ka hisaab)
 
 **20-din accuracy: 63%  |  40-din accuracy: 62%** (✅ = jo promise kiya wahi hua: bullish/neutral bucket → market upar; STRONG_DOWN → market baseline se kamzor)
 
 | Bucket | Signals | 20-din sahi | 40-din sahi | Avg 20d | Avg 40d |
 |---|---|---|---|---|---|
-| STRONG_UP | 42 | 48% | 43% | +0.9% | +1.4% |
+| STRONG_UP | 41 | 51% | 44% | +1.3% | +1.8% |
 | MILD_UP | 34 | 59% | 53% | +1.3% | +1.8% |
 | NEUTRAL | 60 | 50% | 50% | -0.5% | +0.1% |
 | MILD_DOWN | 20 | 45% | 55% | -0.6% | -1.5% |
@@ -63,22 +63,22 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 
 | Signal din | Bucket | 20-din result | 40-din result |
 |---|---|---|---|
+| 2026-10-14 | STRONG_UP | +11.1% ✅ | +14.6% ✅ |
 | 2026-10-13 | STRONG_UP | +11.3% ✅ | +14.1% ✅ |
 | 2026-10-12 | STRONG_UP | +12.9% ✅ | +15.7% ✅ |
 | 2026-10-09 | STRONG_UP | +11.2% ✅ | +15.3% ✅ |
 | 2026-10-08 | MILD_UP | +12.3% ✅ | +16.4% ✅ |
 | 2026-10-07 | MILD_UP | +8.6% ✅ | +14.7% ✅ |
-| 2026-10-06 | MILD_UP | +5.2% ✅ | +12.8% ✅ |
 
 **Abhi chal rahe (open) signals:**
 
 | Signal din | Bucket | Beete din | Ab tak |
 |---|---|---|---|
-| 2026-12-10 | STRONG_DOWN | 1 din | +0.2% ⏳ |
-| 2026-12-09 | MILD_DOWN | 2 din | -0.2% ⏳ |
-| 2026-12-08 | STRONG_DOWN | 3 din | -0.1% ⏳ |
-| 2026-12-07 | STRONG_DOWN | 4 din | +0.0% ⏳ |
-| 2026-12-04 | STRONG_DOWN | 5 din | +0.9% ⏳ |
+| 2026-12-11 | STRONG_DOWN | 1 din | +0.0% ⏳ |
+| 2026-12-10 | STRONG_DOWN | 2 din | +0.2% ⏳ |
+| 2026-12-09 | MILD_DOWN | 3 din | -0.1% ⏳ |
+| 2026-12-08 | STRONG_DOWN | 4 din | -0.0% ⏳ |
+| 2026-12-07 | STRONG_DOWN | 5 din | +0.0% ⏳ |
 
 > 🪞 **Ye section khud-ba-khud roz update hota hai — system apne purane signals se bhaag nahi sakta.** Accuracy girne lage to turant dikh jayega.
 
@@ -100,47 +100,47 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 
 ## 🧭 SECTOR ROTATION — SABSE MAJBOOT SECTOR (15-saal tested)
 
-**⏸️ STANDBY** — OI signal abhi bullish nahi (score -3.7 < +1.0). 15-saal test ne saaf dikhaya: sector tilt **sirf bullish signal ke saath** kaam karta hai (bina signal: out-of-sample NEGATIVE tha). Isliye abhi sirf ranking dekho, lagao mat.
+**⏸️ STANDBY** — OI signal abhi bullish nahi (score -5.0 < +1.0). 15-saal test ne saaf dikhaya: sector tilt **sirf bullish signal ke saath** kaam karta hai (bina signal: out-of-sample NEGATIVE tha). Isliye abhi sirf ranking dekho, lagao mat.
 
 | Rank | Sector | 6-mahina momentum |
 |---|---|---|
-| 1 | 🟢 **Realty** | +17.8% |
-| 2 | 🟢 **IT** | +15.5% |
-| 3 | · **Pharma** | +13.3% |
-| 4 | · **Bank** | +11.8% |
-| 5 | · **Auto** | +6.6% |
-| 6 | · **CapGoods** | +6.5% |
-| 7 | · **Energy** | +3.3% |
-| 8 | · **FMCG** | -2.5% |
-| 9 | · **Finance** | -3.6% |
-| 10 | · **Consumer** | -4.0% |
-| 11 | · **Infra** | -5.0% |
-| 12 | · **Telecom** | -6.0% |
-| 13 | · **Cement** | -7.2% |
-| 14 | 🔴 **Power** | -9.5% |
-| 15 | 🔴 **Metal** | -11.8% |
+| 1 | 🟢 **Realty** | +17.4% |
+| 2 | 🟢 **Pharma** | +15.7% |
+| 3 | · **IT** | +13.0% |
+| 4 | · **Bank** | +10.9% |
+| 5 | · **Auto** | +8.3% |
+| 6 | · **CapGoods** | +5.8% |
+| 7 | · **Energy** | +0.6% |
+| 8 | · **FMCG** | -3.2% |
+| 9 | · **Finance** | -4.6% |
+| 10 | · **Consumer** | -5.7% |
+| 11 | · **Telecom** | -6.1% |
+| 12 | · **Infra** | -6.8% |
+| 13 | · **Cement** | -7.8% |
+| 14 | 🔴 **Power** | -10.5% |
+| 15 | 🔴 **Metal** | -12.2% |
 
 **Kya karna:** Intezaar. Jab upar wala signal MILD_UP/STRONG_UP ho, tab ye section ACTIVE ho jayega.
 
 **Top-2 sectors ke stocks (RS order, sirf jankari ke liye):**
-- **Realty:** DLF (+30%), PHOENIXLTD (+24%), PRESTIGE (+18%), OBEROIRLTY (+12%), GODREJPROP (+5%)
-- **IT:** COFORGE (+61%), HCLTECH (+39%), LTTS (+30%), PERSISTENT (+28%), TCS (+23%), WIPRO (+10%)
+- **Realty:** DLF (+32%), PHOENIXLTD (+23%), PRESTIGE (+14%), OBEROIRLTY (+10%), GODREJPROP (+7%)
+- **Pharma:** DIVISLAB (+95%), AUROPHARMA (+35%), ZYDUSLIFE (+19%), TORNTPHARM (+15%), APOLLOHOSP (+14%), CIPLA (+13%)
 
 > 🔴 = sabse kamzor 2 sectors — yahan naya paisa mat lagao.
 > 📏 Rule yaad rakho: KAB/KITNA upar ka MASTER SIGNAL batata hai — ye section sirf **KAHAN** (kaunsa sector) batata hai. Stop-loss -10% yahan bhi.
 
-## 💎 GEM SCANNER — aaj koi setup nahi (2026-12-11)
+## 💎 GEM SCANNER — aaj koi setup nahi (2026-12-15)
 
 **Pattern (15y decoded):** 52w-high se **40%+ gira** + **EMA50 wapas reclaim** (stabilize ho gaya) + **volume 1.5x surge** (koi bada jama kar raha). Test: aise setup ka **32.4%** chance hota hai +25% move ka (normal stock ka sirf 10.7%).
 
 Aaj koi stock teeno sharten poori nahi karta — **ye normal hai** (ye setup mahine mein ~1 baar aata hai;
 isi selectivity se edge hai).
 
-**📒 Pichle gems ka hisaab:** 2026-10-08 TRENT: 🔄 OPEN +13% (43d) · 2026-10-09 TRENT: 🔄 OPEN +13% (42d) · 2026-10-14 TATAELXSI: 🔄 OPEN +18% (39d)
+**📒 Pichle gems ka hisaab:** 2026-10-08 TRENT: 🔄 OPEN +11% (45d) · 2026-10-09 TRENT: 🔄 OPEN +11% (44d) · 2026-10-14 TATAELXSI: 🔄 OPEN +10% (41d)
 
 > 🔎 *Imandari note: backtest aaj ke zinda stocks par hai (survivorship) — isliye real expectancy thodi kam maan ke chalo; position sizing (5-10% max) hi asli suraksha hai. Midcaps par ye pattern TEST KIYA aur FAIL hua (+1.2% vs +6.7-11.5%) — gems sirf LARGE-CAP mein khoje jayenge, kyunki quality ka floor wahi hota hai.*
 
-## 🏆 STOCK SWEEP — NIFTY 50 KE SABSE STRONG STOCKS (2026-12-11)
+## 🏆 STOCK SWEEP — NIFTY 50 KE SABSE STRONG STOCKS (2026-12-15)
 
 **Rule (15-saal tested):** A+ = price EMA50 ke upar **+** RS top-10% (126-din return, 50 stocks mein).
 In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)** se beat kiya
@@ -148,14 +148,14 @@ In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)*
 
 | Stock | Grade | RS rank /100 | 1-mahina return | Price |
 |---|---|---|---|---|
-| **DIVISLAB** | A+ ⭐ | 100 | +11.3% | 12,652 |
-| **HCLTECH** | A+ ⭐ | 97 | +10.1% | 1,536 |
+| **DIVISLAB** | A+ ⭐ | 100 | +12.9% | 12,920 |
+| **HCLTECH** | A+ ⭐ | 97 | +10.9% | 1,529 |
 | **KOTAKBANK** | A+ ⭐ | 95 | +5.7% | 516 |
-| **ICICIBANK** | A+ ⭐ | 93 | +6.0% | 1,665 |
-| **TCS** | A+ ⭐ | 91 | +6.9% | 2,644 |
-| BAJFINANCE | B (watch) | 89 | +0.6% | 1,086 |
-| HDFCBANK | B (watch) | 87 | +7.2% | 865 |
-| TRENT | B (watch) | 85 | +0.3% | 3,234 |
+| **ICICIBANK** | A+ ⭐ | 93 | +5.3% | 1,668 |
+| **TCS** | A+ ⭐ | 91 | +9.2% | 2,630 |
+| BAJFINANCE | B (watch) | 89 | -2.0% | 1,095 |
+| EICHERMOT | B (watch) | 87 | +10.6% | 8,460 |
+| APOLLOHOSP | B (watch) | 85 | +12.3% | 9,576 |
 
 > 💡 **Kaise use karein:** ye "kya kharidna" ka shortlist hai — lekin **kab/kitna** upar wala MASTER
 > SIGNAL hi batayega. Entry signal weak ho to shortlist sirf watchlist hai. Stop-loss -10% yahan bhi pakka.
@@ -169,66 +169,43 @@ In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)*
 4. Ye system 10 mein se 7-8 baar sahi hai — **2-3 baar galat bhi hoga.** Isliye upar ke niyam hi tumhara asli bachav hain.
 5. Kya kharidna hai confusion ho to: **NIFTYBEES** (Nifty 50 ETF) — isi index par ye pura system bana hai.
 
-*Ye financial advice nahi hai — 15 saal ke data par bana educational system hai. | Generated: 2026-12-12T07:51:31+00:00 UTC*
+*Ye financial advice nahi hai — 15 saal ke data par bana educational system hai. | Generated: 2026-12-15T11:25:56+00:00 UTC*
 
 ---
 
 ## 🧲 INDEX SWEEP SCANNER — konsa index STRONG hai?
 
-*Session: 2026-12-11 · scan: saare NSE indices (bond/G-sec chhodke)*
+*Session: 2026-12-14 · scan: saare NSE indices (bond/G-sec chhodke)*
 
 **Ye kya hai (1 line):** Jab koi index apne purane LOW ke niche wick maar ke wapas UPAR band ho (= stop-loss hunt complete), to wo index aur uske stocks aage strong rehne ke candidate hain.
 
-### ✅ Aaj 16 index mein SWEEP COMPLETE hua:
+### ✅ Aaj 1 index mein SWEEP COMPLETE hua:
 
 | # | GRADE | Index | 20d RS rank | Swept Level | Depth% | Wick% | Close vs Level | RSI | Trend(>E50) | Score |
 |---|-------|-------|-------------|-------------|--------|-------|----------------|-----|-------------|-------|
-| 1 | 🟢 A+ | **Nifty Chemicals** | 82/100 | 29656.95 | 0.41 | 50 | +0.16% | 65 | ✅ | 59 |
-| 2 | 🟢 A+ | **Nifty500 Flexicap Quality 30** | 62/100 | 10218.85 | 0.36 | 51 | +0.76% | 61 | ✅ | 73 |
-| 3 | 🟢 A+ | **Nifty MNC** | 59/100 | 30879.65 | 0.23 | 33 | +0.47% | 55 | ✅ | 61 |
-| 4 | 🟡 B | **Nifty500 Momentum 50** | 44/100 | 54666.10 | 0.06 | 56 | +0.85% | 57 | ✅ | 75 |
-| 5 | 🟡 B | **Nifty500 Quality 50** | 39/100 | 19315.25 | 0.27 | 49 | +0.55% | 58 | ✅ | 71 |
-| 6 | 🟡 B | **Nifty MidSmall Financial Services** | 37/100 | 22338.20 | 0.32 | 35 | +0.81% | 57 | ✅ | 64 |
-| 7 | 🟡 B | **Nifty Smallcap250 Momentum Quality 100** | 24/100 | 48606.15 | 0.61 | 78 | +0.14% | 54 | ✅ | 75 |
-| 8 | 🟡 B | **Nifty Consumer Durables** | 17/100 | 37555.00 | 0.23 | 64 | +1.79% | 52 | ✅ | 81 |
-| 9 | 🟡 B | **Nifty200 Alpha 30** | 17/100 | 26376.05 | 0.37 | 38 | +0.91% | 55 | ✅ | 69 |
-| 10 | 🟡 B | **NIFTY100 Alpha 30** | 12/100 | 17663.05 | 0.72 | 42 | +0.45% | 52 | ✅ | 68 |
-| 11 | 🟡 B | **Nifty Smallcap250 Quality 50** | 10/100 | 24696.70 | 0.27 | 71 | +0.49% | 51 | ✅ | 75 |
-| 12 | 🟡 B | **Nifty India Select 5 Corporate Groups (MAATR)** | 8/100 | 38261.95 | 0.57 | 32 | +0.54% | 49 | ✅ | 59 |
-| 13 | 🟡 B | **Nifty High Beta 50** | 7/100 | 4285.40 | 0.10 | 35 | +1.54% | 53 | ✅ | 70 |
-| 14 | ⚪ C | **Nifty Microcap 250** | 7/100 | 24936.45 | 0.26 | 37 | +0.74% | 50 | ❌ | 63 |
-| 15 | ⚪ C | **Nifty Cement** | 6/100 | 13937.75 | 0.43 | 42 | +0.79% | 45 | ❌ | 55 |
-| 16 | ⚪ C | **Nifty India Railways PSU** | 4/100 | 2485.05 | 0.11 | 41 | +1.15% | 43 | ❌ | 61 |
+| 1 | 🟡 B | **Nifty Financial Services Ex-Bank** | 20/100 | 32175.80 | 0.12 | 46 | +0.52% | 58 | ✅ | 66 |
 
 **GRADE ka matlab (1 saal, 131 indices, 1,486 sweeps par test kiya):**
 - 🟢 **A+** = sweep + index pehle se STRONG (RS≥50) + trend upar → aage 10-20 din baaki market se behtar chalne ke best chances (+0.9% extra, 54-55% beat)
 - 🟡 **B** = sweep + (strong RS *ya* uptrend, dono nahi) → theek-thaak, half conviction
 - ⚪ **C** = weak index ka counter-trend sweep → KOI edge nahi mila, sirf jaankari
 
-**Aaj ka #1: Nifty Chemicals** (🟢 A+) — level 29656.95 sweep karke +0.16% upar band hua.
+**Aaj ka #1: Nifty Financial Services Ex-Bank** (🟡 B) — level 32175.80 sweep karke +0.52% upar band hua.
 
 **Kaise use karna (swing ke liye):**
 - Ye WATCHLIST hai, buy-order nahi — A+ wale index (aur uske bade stocks) nazar mein rakho
-- Agle din index **29656.95 ke UPAR TIKA RAHE** to setup valid
-- Setup FAIL = close wapas sweep low (29536.75) ke niche → bhool jao
+- Agle din index **32175.80 ke UPAR TIKA RAHE** to setup valid
+- Setup FAIL = close wapas sweep low (32138.45) ke niche → bhool jao
 - Paisa lagana hamesha MASTER SIGNAL (upar wala) ke hisab se — ye scanner sirf batata hai KONSA index/sector strong hai
 
-![Nifty Chemicals](charts/sweep_nifty_chemicals.png)
-
-![Nifty500 Flexicap Quality 30](charts/sweep_nifty500_flexicap_quality_30.png)
-
-![Nifty MNC](charts/sweep_nifty_mnc.png)
-
-![Nifty500 Momentum 50](charts/sweep_nifty500_momentum_50.png)
-
-![Nifty500 Quality 50](charts/sweep_nifty500_quality_50.png)
+![Nifty Financial Services Ex-Bank](charts/sweep_nifty_financial_services_ex_bank.png)
 
 
 ---
 
 ## 📅 WEEKLY SWEEP SCANNER — bada timeframe, zyada strong signal
 
-*Last closed week ke hisab se · data till 2026-12-11 · ye signal pura hafta valid rehta hai*
+*Last closed week ke hisab se · data till 2026-12-14 · ye signal pura hafta valid rehta hai*
 
 **Ye kya hai (1 line):** Jo kaam daily sweep 1 din mein karta hai, wahi WEEKLY candle par ho to bade khiladi ka POORE HAFTE ka sauda dikhta hai — isliye ye signal zyada bharosemand hai (15-saal test: Nifty +8 hafte 69% win, Bank Nifty 76% win).
 
@@ -242,34 +219,34 @@ Ye normal hai — weekly sweep rare hota hai. Jis hafte aayega, yahan chart ke s
 
 *Yahan har sweep 1-2 hafte tak dikhta rahega taaki khud dekh sako: sweep ke baad sach mein uptrend aaya ya nahi.*
 
-### 🧲 DAILY sweeps (pichle 10 din ke 31 setups):
+### 🧲 DAILY sweeps (pichle 10 din ke 46 setups):
 
 | Index | Sweep kab | Kitne din hue | Tab close | Ab close | Badlav | Status |
 |-------|-----------|---------------|-----------|----------|--------|--------|
-| **Nifty Midcap 150** | 2026-12-09 | 2 din | 22965.20 | 22816.80 | **-0.6%** | ❌ FAIL (sweep low tod diya) |
-| **Nifty500 Quality 50** | 2026-12-08 | 3 din | 19531.25 | 19420.80 | **-0.6%** | 🟠 KAMZOR (level ke niche, par sweep low nahi toda) |
-| **Nifty Transportation & Logistics** | 2026-12-07 | 4 din | 26359.00 | 27059.40 | **+2.7%** | ✅ UPTREND chal raha |
-| **Nifty Core Housing** | 2026-12-07 | 4 din | 15256.75 | 15319.80 | **+0.4%** | ✅ UPTREND chal raha |
-| **Nifty Rural** | 2026-12-07 | 4 din | 15399.10 | 15411.80 | **+0.1%** | ✅ UPTREND chal raha |
-| **Nifty Housing** | 2026-12-07 | 4 din | 12101.40 | 12084.20 | **-0.1%** | 🟡 WATCH (level ke upar tika hai) |
-| **Nifty India Infrastructure & Logistics** | 2026-12-07 | 4 din | 11798.25 | 11753.05 | **-0.4%** | 🟡 WATCH (level ke upar tika hai) |
-| **Nifty200 Alpha 30** | 2026-12-07 | 4 din | 26729.55 | 26615.60 | **-0.4%** | 🟡 WATCH (level ke upar tika hai) |
-| **Nifty500 Multicap Infrastructure 50:30:20** | 2026-12-07 | 4 din | 14581.00 | 14514.55 | **-0.5%** | 🟡 WATCH (level ke upar tika hai) |
-| **NIFTY100 Alpha 30** | 2026-12-07 | 4 din | 17877.35 | 17742.90 | **-0.8%** | 🟠 KAMZOR (level ke niche, par sweep low nahi toda) |
-| **Nifty Oil & Gas** | 2026-12-07 | 4 din | 11363.50 | 11260.80 | **-0.9%** | 🟡 WATCH (level ke upar tika hai) |
-| **Nifty India Internet** | 2026-12-04 | 5 din | 1461.10 | 1515.45 | **+3.7%** | ✅ UPTREND chal raha |
-| *...aur 19 setups* | | | | | | *(unme ✅ 16 / ❌ 0)* |
+| **Nifty MidSmall Financial Services** | 2026-12-11 | 1 din | 22519.05 | 22623.05 | **+0.5%** | ✅ UPTREND chal raha |
+| **Nifty Smallcap250 Quality 50** | 2026-12-11 | 1 din | 24817.50 | 24926.35 | **+0.4%** | ✅ UPTREND chal raha |
+| **Nifty200 Momentum 30** | 2026-12-11 | 1 din | 30290.50 | 30379.95 | **+0.3%** | ✅ UPTREND chal raha |
+| **Nifty Smallcap250 Momentum Quality 100** | 2026-12-11 | 1 din | 48675.10 | 48804.85 | **+0.3%** | ✅ UPTREND chal raha |
+| **Nifty500 Momentum 50** | 2026-12-11 | 1 din | 55133.00 | 55273.80 | **+0.3%** | ✅ UPTREND chal raha |
+| **Nifty MNC** | 2026-12-11 | 1 din | 31025.55 | 31071.10 | **+0.1%** | ✅ UPTREND chal raha |
+| **Nifty500 Quality 50** | 2026-12-11 | 1 din | 19420.80 | 19446.45 | **+0.1%** | ✅ UPTREND chal raha |
+| **Nifty Commodities** | 2026-12-11 | 1 din | 9242.95 | 9245.20 | **+0.0%** | ✅ UPTREND chal raha |
+| **Nifty500 Flexicap Quality 30** | 2026-12-11 | 1 din | 10296.30 | 10294.55 | **-0.0%** | 🟡 WATCH (level ke upar tika hai) |
+| **Nifty India Select 5 Corporate Groups (MAATR)** | 2026-12-11 | 1 din | 38469.65 | 38442.50 | **-0.1%** | 🟡 WATCH (level ke upar tika hai) |
+| **Nifty500 Equal Weight** | 2026-12-11 | 1 din | 14654.65 | 14642.60 | **-0.1%** | 🟡 WATCH (level ke upar tika hai) |
+| **Nifty High Beta 50** | 2026-12-11 | 1 din | 4351.30 | 4346.25 | **-0.1%** | 🟡 WATCH (level ke upar tika hai) |
+| *...aur 34 setups* | | | | | | *(unme ✅ 18 / ❌ 4)* |
 
 ### 📅 WEEKLY sweeps (pichle 3 closed weeks ke 6 setups):
 
 | Index | Sweep week | Kitne hafte hue | Pools | Tab close | Ab close | Badlav | Status |
 |-------|------------|-----------------|-------|-----------|----------|--------|--------|
+| **Nifty50 TR 1x Inverse** | 2026-12-04 | 1 hafte | 1 | 169.15 | 167.90 | **-0.7%** | 🟡 WATCH (level ke upar tika hai) |
 | **Nifty50 PR 1x Inverse** | 2026-12-04 | 1 hafte | 1 | 208.70 | 207.10 | **-0.8%** | 🟡 WATCH (level ke upar tika hai) |
-| **Nifty50 TR 1x Inverse** | 2026-12-04 | 1 hafte | 1 | 169.15 | 167.85 | **-0.8%** | 🟡 WATCH (level ke upar tika hai) |
-| **Nifty Alpha 50** | 2026-11-27 | 2 hafte | 2 ⚠️ | 53775.60 | 55637.50 | **+3.5%** | ✅ UPTREND chal raha |
-| **Nifty500 Multicap Momentum Quality 50** | 2026-11-27 | 2 hafte | 2 ⚠️ | 40827.95 | 41435.50 | **+1.5%** | ✅ UPTREND chal raha |
-| **Nifty Midcap Select** | 2026-11-27 | 2 hafte | 2 ⚠️ | 14360.25 | 14538.20 | **+1.2%** | ✅ UPTREND chal raha |
-| **Nifty200 Momentum 30** | 2026-11-27 | 2 hafte | 1 | 30161.25 | 30290.50 | **+0.4%** | ✅ UPTREND chal raha |
+| **Nifty Alpha 50** | 2026-11-27 | 2 hafte | 2 ⚠️ | 53775.60 | 54884.85 | **+2.1%** | ✅ UPTREND chal raha |
+| **Nifty500 Multicap Momentum Quality 50** | 2026-11-27 | 2 hafte | 2 ⚠️ | 40827.95 | 41565.55 | **+1.8%** | ✅ UPTREND chal raha |
+| **Nifty Midcap Select** | 2026-11-27 | 2 hafte | 2 ⚠️ | 14360.25 | 14480.10 | **+0.8%** | ✅ UPTREND chal raha |
+| **Nifty200 Momentum 30** | 2026-11-27 | 2 hafte | 1 | 30161.25 | 30379.95 | **+0.7%** | ✅ UPTREND chal raha |
 
 **Scorecard (weekly):** ✅ 4 working | ❌ 0 failed | baki watch/kamzor — market ke saath milake dekho (agar pura market gira hai to sweep-fail market ki galti hai, system ki nahi).
 
@@ -277,17 +254,17 @@ Ye normal hai — weekly sweep rare hota hai. Jis hafte aayega, yahan chart ke s
 
 **Status samajhna:** ✅ = sweep sahi nikla, uptrend chal raha | 🟡 = level ke upar hai, thoda aur time do | 🟠 = kamzor pada | ❌ = sweep low toot gaya = setup FAIL, bhool jao
 
-![Nifty Midcap 150](charts/track_nifty_midcap_150.png)
+![Nifty MidSmall Financial Services](charts/track_nifty_midsmall_financial_services.png)
 
-![Nifty500 Quality 50](charts/track_nifty500_quality_50.png)
+![Nifty Smallcap250 Quality 50](charts/track_nifty_smallcap250_quality_50.png)
 
-![Nifty Transportation & Logistics](charts/track_nifty_transportation_logistics.png)
+![Nifty200 Momentum 30](charts/track_nifty200_momentum_30.png)
 
-![Nifty Core Housing](charts/track_nifty_core_housing.png)
-
-![Nifty50 PR 1x Inverse](charts/wtrack_nifty50_pr_1x_inverse.png)
+![Nifty Smallcap250 Momentum Quality 100](charts/track_nifty_smallcap250_momentum_quality_100.png)
 
 ![Nifty50 TR 1x Inverse](charts/wtrack_nifty50_tr_1x_inverse.png)
+
+![Nifty50 PR 1x Inverse](charts/wtrack_nifty50_pr_1x_inverse.png)
 
 ![Nifty Alpha 50](charts/wtrack_nifty_alpha_50.png)
 
