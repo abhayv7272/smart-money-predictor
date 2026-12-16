@@ -1,5 +1,5 @@
 # 🙋 AAJ KA SIGNAL — Simple Bhasha Mein
-### Date: 2026-12-14 (shaam ke NSE data se) | Nifty: 25900.6
+### Date: 2026-12-15 (shaam ke NSE data se) | Nifty: 25900.6
 
 ---
 
@@ -27,7 +27,7 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 | Cheez | Status | Matlab |
 |---|---|---|
 | Market ka trend | **UPAR ⬆️** | Nifty apni 200-din ki average price se upar hai = healthy |
-| Bade khiladi (FII/operators) | **STRONG DOWN** | score -4.96 (+2.5 se upar = zor se kharid rahe; -2.5 se niche = zor se bech rahe) |
+| Bade khiladi (FII/operators) | **STRONG DOWN** | score -4.52 (+2.5 se upar = zor se kharid rahe; -2.5 se niche = zor se bech rahe) |
 | 🟢 Bottom signal | **off** | abhi nahi |
 | 🔴 Top warning | **🔴 ACTIVE** | Sab log overconfident = top ke paas ho sakte hain, profit bachao |
 
@@ -47,13 +47,13 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 
 > 💡 **Matlab:** aaj entry lo to result ka asli test **1-2 mahine baad** hona hai. Beech ke din-hafte ka shor ignore karo — stop-loss (-10%) ke alawa koi reaction mat do.
 
-## 📒 SYSTEM KA APNA REPORT CARD (pichhle 12 mahine ke 205 daily signals — khud ka hisaab)
+## 📒 SYSTEM KA APNA REPORT CARD (pichhle 12 mahine ke 206 daily signals — khud ka hisaab)
 
-**20-din accuracy: 63%  |  40-din accuracy: 62%** (✅ = jo promise kiya wahi hua: bullish/neutral bucket → market upar; STRONG_DOWN → market baseline se kamzor)
+**20-din accuracy: 64%  |  40-din accuracy: 62%** (✅ = jo promise kiya wahi hua: bullish/neutral bucket → market upar; STRONG_DOWN → market baseline se kamzor)
 
 | Bucket | Signals | 20-din sahi | 40-din sahi | Avg 20d | Avg 40d |
 |---|---|---|---|---|---|
-| STRONG_UP | 41 | 51% | 44% | +1.3% | +1.8% |
+| STRONG_UP | 42 | 52% | 45% | +1.5% | +2.0% |
 | MILD_UP | 34 | 59% | 53% | +1.3% | +1.8% |
 | NEUTRAL | 60 | 50% | 50% | -0.5% | +0.1% |
 | MILD_DOWN | 20 | 45% | 55% | -0.6% | -1.5% |
@@ -63,29 +63,29 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 
 | Signal din | Bucket | 20-din result | 40-din result |
 |---|---|---|---|
+| 2026-10-15 | STRONG_UP | +10.0% ✅ | +12.6% ✅ |
 | 2026-10-14 | STRONG_UP | +11.1% ✅ | +14.6% ✅ |
 | 2026-10-13 | STRONG_UP | +11.3% ✅ | +14.1% ✅ |
 | 2026-10-12 | STRONG_UP | +12.9% ✅ | +15.7% ✅ |
 | 2026-10-09 | STRONG_UP | +11.2% ✅ | +15.3% ✅ |
 | 2026-10-08 | MILD_UP | +12.3% ✅ | +16.4% ✅ |
-| 2026-10-07 | MILD_UP | +8.6% ✅ | +14.7% ✅ |
 
 **Abhi chal rahe (open) signals:**
 
 | Signal din | Bucket | Beete din | Ab tak |
 |---|---|---|---|
-| 2026-12-11 | STRONG_DOWN | 1 din | +0.0% ⏳ |
-| 2026-12-10 | STRONG_DOWN | 2 din | +0.2% ⏳ |
-| 2026-12-09 | MILD_DOWN | 3 din | -0.1% ⏳ |
-| 2026-12-08 | STRONG_DOWN | 4 din | -0.0% ⏳ |
-| 2026-12-07 | STRONG_DOWN | 5 din | +0.0% ⏳ |
+| 2026-12-14 | STRONG_DOWN | 1 din | -0.1% ⏳ |
+| 2026-12-11 | STRONG_DOWN | 2 din | -0.1% ⏳ |
+| 2026-12-10 | STRONG_DOWN | 3 din | +0.1% ⏳ |
+| 2026-12-09 | MILD_DOWN | 4 din | -0.2% ⏳ |
+| 2026-12-08 | STRONG_DOWN | 5 din | -0.1% ⏳ |
 
 > 🪞 **Ye section khud-ba-khud roz update hota hai — system apne purane signals se bhaag nahi sakta.** Accuracy girne lage to turant dikh jayega.
 
 
 ## 🏦 BANK NIFTY — WAHI SIGNAL, DUSRA INDEX (15-saal verified)
 
-**Aaj:** Bank Nifty **64,392** (-0.25% din ka)
+**Aaj:** Bank Nifty **64,082** (-0.48% din ka)
 
 | Horizon | Aaj ke bucket (STRONG DOWN) ke baad BNF | Baseline |
 |---|---|---|
@@ -100,47 +100,47 @@ Kyun? India ka trend upar hai LEKIN America (S&P 500) girawat mein hai — globa
 
 ## 🧭 SECTOR ROTATION — SABSE MAJBOOT SECTOR (15-saal tested)
 
-**⏸️ STANDBY** — OI signal abhi bullish nahi (score -5.0 < +1.0). 15-saal test ne saaf dikhaya: sector tilt **sirf bullish signal ke saath** kaam karta hai (bina signal: out-of-sample NEGATIVE tha). Isliye abhi sirf ranking dekho, lagao mat.
+**⏸️ STANDBY** — OI signal abhi bullish nahi (score -4.5 < +1.0). 15-saal test ne saaf dikhaya: sector tilt **sirf bullish signal ke saath** kaam karta hai (bina signal: out-of-sample NEGATIVE tha). Isliye abhi sirf ranking dekho, lagao mat.
 
 | Rank | Sector | 6-mahina momentum |
 |---|---|---|
-| 1 | 🟢 **Realty** | +17.4% |
-| 2 | 🟢 **Pharma** | +15.7% |
-| 3 | · **IT** | +13.0% |
-| 4 | · **Bank** | +10.9% |
-| 5 | · **Auto** | +8.3% |
-| 6 | · **CapGoods** | +5.8% |
-| 7 | · **Energy** | +0.6% |
+| 1 | 🟢 **Realty** | +15.6% |
+| 2 | 🟢 **Pharma** | +14.4% |
+| 3 | · **IT** | +11.0% |
+| 4 | · **Bank** | +8.7% |
+| 5 | · **Auto** | +7.1% |
+| 6 | · **CapGoods** | +5.3% |
+| 7 | · **Energy** | +0.0% |
 | 8 | · **FMCG** | -3.2% |
-| 9 | · **Finance** | -4.6% |
-| 10 | · **Consumer** | -5.7% |
-| 11 | · **Telecom** | -6.1% |
-| 12 | · **Infra** | -6.8% |
-| 13 | · **Cement** | -7.8% |
-| 14 | 🔴 **Power** | -10.5% |
-| 15 | 🔴 **Metal** | -12.2% |
+| 9 | · **Finance** | -5.8% |
+| 10 | · **Consumer** | -6.6% |
+| 11 | · **Telecom** | -7.3% |
+| 12 | · **Infra** | -8.1% |
+| 13 | · **Cement** | -9.3% |
+| 14 | 🔴 **Metal** | -12.0% |
+| 15 | 🔴 **Power** | -12.4% |
 
 **Kya karna:** Intezaar. Jab upar wala signal MILD_UP/STRONG_UP ho, tab ye section ACTIVE ho jayega.
 
 **Top-2 sectors ke stocks (RS order, sirf jankari ke liye):**
-- **Realty:** DLF (+32%), PHOENIXLTD (+23%), PRESTIGE (+14%), OBEROIRLTY (+10%), GODREJPROP (+7%)
-- **Pharma:** DIVISLAB (+95%), AUROPHARMA (+35%), ZYDUSLIFE (+19%), TORNTPHARM (+15%), APOLLOHOSP (+14%), CIPLA (+13%)
+- **Realty:** DLF (+26%), PHOENIXLTD (+23%), PRESTIGE (+13%), OBEROIRLTY (+10%), GODREJPROP (+6%)
+- **Pharma:** DIVISLAB (+89%), AUROPHARMA (+31%), ZYDUSLIFE (+17%), TORNTPHARM (+17%), APOLLOHOSP (+14%), SUNPHARMA (+13%)
 
 > 🔴 = sabse kamzor 2 sectors — yahan naya paisa mat lagao.
 > 📏 Rule yaad rakho: KAB/KITNA upar ka MASTER SIGNAL batata hai — ye section sirf **KAHAN** (kaunsa sector) batata hai. Stop-loss -10% yahan bhi.
 
-## 💎 GEM SCANNER — aaj koi setup nahi (2026-12-15)
+## 💎 GEM SCANNER — aaj koi setup nahi (2026-12-16)
 
 **Pattern (15y decoded):** 52w-high se **40%+ gira** + **EMA50 wapas reclaim** (stabilize ho gaya) + **volume 1.5x surge** (koi bada jama kar raha). Test: aise setup ka **32.4%** chance hota hai +25% move ka (normal stock ka sirf 10.7%).
 
 Aaj koi stock teeno sharten poori nahi karta — **ye normal hai** (ye setup mahine mein ~1 baar aata hai;
 isi selectivity se edge hai).
 
-**📒 Pichle gems ka hisaab:** 2026-10-08 TRENT: 🔄 OPEN +11% (45d) · 2026-10-09 TRENT: 🔄 OPEN +11% (44d) · 2026-10-14 TATAELXSI: 🔄 OPEN +10% (41d)
+**📒 Pichle gems ka hisaab:** 2026-10-08 TRENT: 🔄 OPEN +9% (46d) · 2026-10-09 TRENT: 🔄 OPEN +9% (45d) · 2026-10-14 TATAELXSI: 🔄 OPEN +7% (42d)
 
 > 🔎 *Imandari note: backtest aaj ke zinda stocks par hai (survivorship) — isliye real expectancy thodi kam maan ke chalo; position sizing (5-10% max) hi asli suraksha hai. Midcaps par ye pattern TEST KIYA aur FAIL hua (+1.2% vs +6.7-11.5%) — gems sirf LARGE-CAP mein khoje jayenge, kyunki quality ka floor wahi hota hai.*
 
-## 🏆 STOCK SWEEP — NIFTY 50 KE SABSE STRONG STOCKS (2026-12-15)
+## 🏆 STOCK SWEEP — NIFTY 50 KE SABSE STRONG STOCKS (2026-12-16)
 
 **Rule (15-saal tested):** A+ = price EMA50 ke upar **+** RS top-10% (126-din return, 50 stocks mein).
 In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)** se beat kiya
@@ -148,14 +148,14 @@ In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)*
 
 | Stock | Grade | RS rank /100 | 1-mahina return | Price |
 |---|---|---|---|---|
-| **DIVISLAB** | A+ ⭐ | 100 | +12.9% | 12,920 |
-| **HCLTECH** | A+ ⭐ | 97 | +10.9% | 1,529 |
-| **KOTAKBANK** | A+ ⭐ | 95 | +5.7% | 516 |
-| **ICICIBANK** | A+ ⭐ | 93 | +5.3% | 1,668 |
-| **TCS** | A+ ⭐ | 91 | +9.2% | 2,630 |
-| BAJFINANCE | B (watch) | 89 | -2.0% | 1,095 |
-| EICHERMOT | B (watch) | 87 | +10.6% | 8,460 |
-| APOLLOHOSP | B (watch) | 85 | +12.3% | 9,576 |
+| **DIVISLAB** | A+ ⭐ | 100 | +14.8% | 12,721 |
+| **KOTAKBANK** | A+ ⭐ | 97 | +4.6% | 517 |
+| **HCLTECH** | A+ ⭐ | 95 | +6.1% | 1,469 |
+| **ICICIBANK** | A+ ⭐ | 93 | +3.7% | 1,644 |
+| **TCS** | A+ ⭐ | 91 | +7.2% | 2,579 |
+| APOLLOHOSP | B (watch) | 89 | +9.0% | 9,557 |
+| BAJFINANCE | B (watch) | 87 | -2.6% | 1,081 |
+| SUNPHARMA | B (watch) | 85 | +9.9% | 2,053 |
 
 > 💡 **Kaise use karein:** ye "kya kharidna" ka shortlist hai — lekin **kab/kitna** upar wala MASTER
 > SIGNAL hi batayega. Entry signal weak ho to shortlist sirf watchlist hai. Stop-loss -10% yahan bhi pakka.
@@ -169,7 +169,7 @@ In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)*
 4. Ye system 10 mein se 7-8 baar sahi hai — **2-3 baar galat bhi hoga.** Isliye upar ke niyam hi tumhara asli bachav hain.
 5. Kya kharidna hai confusion ho to: **NIFTYBEES** (Nifty 50 ETF) — isi index par ye pura system bana hai.
 
-*Ye financial advice nahi hai — 15 saal ke data par bana educational system hai. | Generated: 2026-12-15T12:13:58+00:00 UTC*
+*Ye financial advice nahi hai — 15 saal ke data par bana educational system hai. | Generated: 2026-12-16T06:59:09+00:00 UTC*
 
 ---
 

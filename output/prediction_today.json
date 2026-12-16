@@ -5,23 +5,25 @@
   "MASTER_deploy_detail": "India ka trend upar LEKIN America (S&P 500) apne 200DMA ke niche \u2014 global girawat aksar India ko kheench leti hai. Thoda cash rakho. [Verified: ye filter DD -24.5%\u2192-21.9% aur Sharpe 0.67\u21920.74 karta hai]",
   "bottom_signal_B3": "off",
   "top_warning_T4": "\ud83d\udd34 ACTIVE",
-  "data_date": "2026-12-14",
+  "data_date": "2026-12-15",
   "price_date": "2026-12-15",
   "nifty_close": 25900.6,
   "dma200": 24012.39,
-  "score_v2": -4.96,
+  "score_v2": -4.52,
   "bucket": "STRONG_DOWN",
   "components": {
-    "s_pro": -1.04,
-    "s_stk": -0.04,
-    "s_fiiC": -1.82,
-    "s_opt": 0.69,
-    "s_dii": -1.52
+    "s_pro": -1.07,
+    "s_stk": -0.01,
+    "s_fiiC": -1.79,
+    "s_opt": 1.09,
+    "s_dii": -1.5
   },
   "layer1_base_allocation": "100% (Nifty > 200DMA)",
   "layer2_new_entry": "NO new entries",
   "layer3_outlook_40d": "+0.1% avg, 54% up",
   "layer3_outlook_60d": "+0.6% avg, 53% up",
-  "generated_utc": "2026-12-15T12:13:58+00:00",
-  "new_oi_dates_added": []
+  "generated_utc": "2026-12-16T06:59:09+00:00",
+  "new_oi_dates_added": [
+    "2026-12-15"
+  ]
 }
