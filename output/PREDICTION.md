@@ -104,27 +104,27 @@ Kyun? Trend upar hai LEKIN bade khiladi zor se BECH rahe hain — ye combo histo
 
 | Rank | Sector | 6-mahina momentum |
 |---|---|---|
-| 1 | 🟢 **Pharma** | +13.5% |
-| 2 | 🟢 **IT** | +13.1% |
-| 3 | · **Realty** | +11.9% |
+| 1 | 🟢 **Pharma** | +12.5% |
+| 2 | 🟢 **Realty** | +10.3% |
+| 3 | · **IT** | +9.9% |
 | 4 | · **Bank** | +8.4% |
-| 5 | · **Auto** | +4.3% |
-| 6 | · **Energy** | +1.7% |
-| 7 | · **FMCG** | -4.4% |
-| 8 | · **Telecom** | -5.4% |
-| 9 | · **Metal** | -7.2% |
-| 10 | · **Finance** | -7.3% |
-| 11 | · **Consumer** | -8.0% |
-| 12 | · **CapGoods** | -9.5% |
-| 13 | · **Infra** | -11.7% |
-| 14 | 🔴 **Power** | -11.8% |
-| 15 | 🔴 **Cement** | -12.4% |
+| 5 | · **Auto** | +3.1% |
+| 6 | · **Energy** | +1.4% |
+| 7 | · **FMCG** | -6.3% |
+| 8 | · **Telecom** | -7.1% |
+| 9 | · **Finance** | -7.1% |
+| 10 | · **Metal** | -7.4% |
+| 11 | · **Consumer** | -9.1% |
+| 12 | · **CapGoods** | -10.8% |
+| 13 | · **Power** | -11.9% |
+| 14 | 🔴 **Infra** | -12.3% |
+| 15 | 🔴 **Cement** | -13.0% |
 
 **Kya karna:** Intezaar. Jab upar wala signal MILD_UP/STRONG_UP ho, tab ye section ACTIVE ho jayega.
 
 **Top-2 sectors ke stocks (RS order, sirf jankari ke liye):**
-- **Pharma:** DIVISLAB (+93%), AUROPHARMA (+25%), ZYDUSLIFE (+21%), SUNPHARMA (+16%), TORNTPHARM (+14%), APOLLOHOSP (+11%)
-- **IT:** COFORGE (+54%), LTTS (+41%), HCLTECH (+31%), PERSISTENT (+29%), TCS (+20%), WIPRO (+8%)
+- **Pharma:** DIVISLAB (+93%), AUROPHARMA (+24%), ZYDUSLIFE (+19%), SUNPHARMA (+15%), TORNTPHARM (+13%), APOLLOHOSP (+10%)
+- **Realty:** DLF (+27%), PHOENIXLTD (+21%), PRESTIGE (+7%), OBEROIRLTY (+1%), GODREJPROP (-3%)
 
 > 🔴 = sabse kamzor 2 sectors — yahan naya paisa mat lagao.
 > 📏 Rule yaad rakho: KAB/KITNA upar ka MASTER SIGNAL batata hai — ye section sirf **KAHAN** (kaunsa sector) batata hai. Stop-loss -10% yahan bhi.
@@ -136,11 +136,11 @@ Kyun? Trend upar hai LEKIN bade khiladi zor se BECH rahe hain — ye combo histo
 Aaj koi stock teeno sharten poori nahi karta — **ye normal hai** (ye setup mahine mein ~1 baar aata hai;
 isi selectivity se edge hai).
 
-**📒 Pichle gems ka hisaab:** 2026-10-08 TRENT: 🔄 OPEN +11% (52d) · 2026-10-09 TRENT: 🔄 OPEN +11% (51d) · 2026-10-14 TATAELXSI: 🔄 OPEN +10% (48d)
+**📒 Pichle gems ka hisaab:** 2026-10-08 TRENT: 🔄 OPEN +11% (52d) · 2026-10-09 TRENT: 🔄 OPEN +12% (51d) · 2026-10-14 TATAELXSI: 🔄 OPEN +9% (48d)
 
 > 🔎 *Imandari note: backtest aaj ke zinda stocks par hai (survivorship) — isliye real expectancy thodi kam maan ke chalo; position sizing (5-10% max) hi asli suraksha hai. Midcaps par ye pattern TEST KIYA aur FAIL hua (+1.2% vs +6.7-11.5%) — gems sirf LARGE-CAP mein khoje jayenge, kyunki quality ka floor wahi hota hai.*
 
-## 🏆 STOCK SWEEP — NIFTY 50 KE SABSE STRONG STOCKS (2026-12-23)
+## 🏆 STOCK SWEEP — NIFTY 50 KE SABSE STRONG STOCKS (2026-12-24)
 
 **Rule (15-saal tested):** A+ = price EMA50 ke upar **+** RS top-10% (126-din return, 50 stocks mein).
 In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)** se beat kiya
@@ -148,14 +148,12 @@ In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)*
 
 | Stock | Grade | RS rank /100 | 1-mahina return | Price |
 |---|---|---|---|---|
-| **DIVISLAB** | A+ ⭐ | 100 | +15.0% | 12,887 |
-| **HCLTECH** | A+ ⭐ | 97 | +4.4% | 1,425 |
-| **KOTAKBANK** | A+ ⭐ | 95 | +1.5% | 511 |
-| **TCS** | A+ ⭐ | 93 | +1.6% | 2,500 |
-| **ICICIBANK** | A+ ⭐ | 91 | +2.9% | 1,632 |
-| SUNPHARMA | B (watch) | 89 | +14.3% | 2,154 |
-| TITAN | B (watch) | 87 | +3.5% | 4,845 |
-| EICHERMOT | B (watch) | 85 | +2.8% | 8,404 |
+| **DIVISLAB** | A+ ⭐ | 100 | +10.3% | 12,929 |
+| **KOTAKBANK** | A+ ⭐ | 95 | +0.2% | 510 |
+| **ICICIBANK** | A+ ⭐ | 91 | -0.6% | 1,630 |
+| SUNPHARMA | B (watch) | 89 | +12.1% | 2,130 |
+| TITAN | B (watch) | 87 | +1.9% | 4,776 |
+| EICHERMOT | B (watch) | 85 | -0.0% | 8,335 |
 
 > 💡 **Kaise use karein:** ye "kya kharidna" ka shortlist hai — lekin **kab/kitna** upar wala MASTER
 > SIGNAL hi batayega. Entry signal weak ho to shortlist sirf watchlist hai. Stop-loss -10% yahan bhi pakka.
@@ -169,7 +167,7 @@ In stocks ne equal-weight basket ko average **+1.0pp (40 din) / +1.7pp (60 din)*
 4. Ye system 10 mein se 7-8 baar sahi hai — **2-3 baar galat bhi hoga.** Isliye upar ke niyam hi tumhara asli bachav hain.
 5. Kya kharidna hai confusion ho to: **NIFTYBEES** (Nifty 50 ETF) — isi index par ye pura system bana hai.
 
-*Ye financial advice nahi hai — 15 saal ke data par bana educational system hai. | Generated: 2026-12-24T20:53:34+00:00 UTC*
+*Ye financial advice nahi hai — 15 saal ke data par bana educational system hai. | Generated: 2026-12-25T19:50:27+00:00 UTC*
 
 ---
 
