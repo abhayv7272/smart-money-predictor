@@ -5,23 +5,25 @@
   "MASTER_deploy_detail": "Trend upar LEKIN OI STRONG_DOWN \u2014 danger combo, thoda cash nikalo. [15y: sirf 53% win @40d, -0.3% avg \u2014 ye combo historically kharab hai]",
   "bottom_signal_B3": "off",
   "top_warning_T4": "\ud83d\udd34 ACTIVE",
-  "data_date": "2026-12-24",
-  "price_date": "2026-12-24",
-  "nifty_close": 25280.4,
-  "dma200": 24018.18,
-  "score_v2": -6.79,
+  "data_date": "2026-12-28",
+  "price_date": "2026-12-28",
+  "nifty_close": 25390.65,
+  "dma200": 24022.73,
+  "score_v2": -4.55,
   "bucket": "STRONG_DOWN",
   "components": {
-    "s_pro": -1.6,
-    "s_stk": -0.39,
+    "s_pro": -1.3,
+    "s_stk": 0.13,
     "s_fiiC": -1.55,
-    "s_opt": 0.05,
-    "s_dii": -1.46
+    "s_opt": 0.89,
+    "s_dii": -1.42
   },
   "layer1_base_allocation": "100% (Nifty > 200DMA)",
   "layer2_new_entry": "NO new entries",
   "layer3_outlook_40d": "+0.1% avg, 54% up",
   "layer3_outlook_60d": "+0.6% avg, 53% up",
-  "generated_utc": "2026-12-25T20:54:28+00:00",
-  "new_oi_dates_added": []
+  "generated_utc": "2026-12-28T23:50:29+00:00",
+  "new_oi_dates_added": [
+    "2026-12-28"
+  ]
 }
